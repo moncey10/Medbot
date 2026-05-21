@@ -1,0 +1,4 @@
+node_modules
+.myenv
+myenv
+__pycache__
