@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+myenv/
+venv/
+node_modules/
+.git
+.gitignore
+*.md
+migrate_db.py
